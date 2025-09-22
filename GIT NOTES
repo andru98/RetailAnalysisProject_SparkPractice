@@ -1,0 +1,16 @@
+Scenario 1 : You start by creating a repository in github(remote)
+// you have to bring to your local system; git clone <repo_url>
+   if i add a new file it says untracked and if i edit an existing file it shows modified.
+   whenever i make changes it remains unstaged, we have to stage the changes so that they can be committed, we can then commit the stages changes
+    git add .  (to stage all the changes)
+    git commit -m "message" (to commit the staged changes)
+    git push origin main (to push the committed changes to remote repository) #when our local(laptop) is ahead of remote(github) by 1 commit
+    git status
+Scenario 2: You want to start the development on local and push to github later
+// you have to create a local repository first
+   git init
+   git add .
+   git commit -m "message"
+   git remote add origin <repo_url>  (to link local repo with remote repo)
+   git push origin main (to push the committed changes to remote repository)
+
