@@ -13,6 +13,6 @@ Scenario 2: You want to start the development on local and push to github later
    git commit -m "message"
    git remote add origin <repo_url>  (to link local repo with remote repo)
    git remote -v (to verify the remote repo link)
-   we should rename the master branch to main branch
+   we should rename the master branch to main branch <git branch -M main>
    git push origin main (to push the committed changes to remote repository)
 // when we clone the project fromn remote then origin is refering to that but when we start developing on local, then we need to set the origin
